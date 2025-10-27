@@ -1,0 +1,143 @@
+Micro-Invest Platform — Full Specification (Part 1 of 3)
+
+Project Overview
+----------------
+Brand name: ArborVest (chosen for a classic-modern, trust-forward feel). Arbor evokes growth and trees, Vest evokes investment.
+
+Summary:
+ArborVest is a beginner-friendly micro-investment platform that automates small recurring investments into diversified themed portfolios. The product targets first-time investors and young adults who want low-friction ways to begin investing with minimal capital. ArborVest emphasizes clarity, safety, gradual learning, and long-term habit building.
+
+Design Direction: Classic Modern
+--------------------------------
+- Visual language: Classic modern — clean serif headline paired with a neutral geometric sans body font. Use generous white space and muted but confident color accents.
+- Mood: Trustworthy, calm, aspirational. Focus on clarity and accessible typography; avoid aggressive marketing language.
+- Shapes & textures: Subtle rounded corners, soft shadows, and minimal gradient accents to add depth without flash.
+
+Primary brand tokens
+--------------------
+Colors (HSL variables for Tailwind compatibility):
+- --color-bg: 210 27% 98%    /* hsl(var(--color-bg)) - very light */
+- --color-surface: 210 20% 100% /* white */
+- --color-primary: 220 88% 52%  /* vibrant blue - hsl(220 88% 52%) */
+- --color-primary-600: 220 85% 45%
+- --color-accent: 150 60% 45%   /* green accent for growth themes */
+- --color-muted: 215 12% 60%    /* soft gray/blue for neutral text */
+- --color-ink: 215 20% 10%      /* primary body color */
+- --color-danger: 5 85% 57%     /* red for errors */
+- --color-success: 145 62% 36%  /* green success */
+
+Typography
+----------
+- Headline font: 'Merriweather', serif; 700 weight for hero headings. Classic, trustworthy.
+- UI/Body font: 'Inter', sans-serif; variable for interface text.
+- Scale: base font-size 16px; line-height 1.5; modular scale for H1-H6.
+
+Spacing & radius
+-----------------
+- Base spacing unit: 8px
+- Radii: sm=6px, md=10px, lg=16px
+- Elevation: subtle shadows for cards (0 6px 20px rgba(17,24,39,0.06))
+
+Iconography
+-----------
+- Use a simple geometric icon set (outline glyphs) consistent across the app.
+- Sizes: 16px for inline, 24px for controls, 32-48px for hero/feature illustrations.
+
+Accessibility
+-------------
+- Color contrast: ensure 4.5:1 for body text and 3:1 for large text.
+- Keyboard focus: visible focus ring with primary color 3px outline.
+- Reduced motion: respect prefers-reduced-motion and disable nonessential animations.
+
+Global Layout & Components
+--------------------------
+1) Global header (shared across pages)
+- Left: logo (compact mark) and brand name.
+- Center: navigation links: Home, How it Works, Portfolios, Learn, Pricing.
+- Right: CTA primary (Sign up / Dashboard if logged in) and profile icon.
+- Sticky behavior: translucent backdrop blur when scrolled.
+
+2) Footer (site-wide)
+- Columns: Product, Learn, Legal, Company
+- Tiny print: copyright, terms, privacy
+- Social icons: subtle monochrome
+
+3) Container & grid system
+- Max width 1180px center-aligned for content.
+- Responsive padding: 16px on mobile, 24px on tablet, 40px on desktop.
+
+4) Reusable components
+- Button variants: primary (filled), secondary (outline), ghost (link), danger
+- Card: surface with padding, subtle radius, optional media header
+- Modal: centered overlay with accessible aria labels and keyboard dismiss
+- Form controls: labeled inputs, inline validation messages, helper text
+- Chips & badges: for categories & statuses
+- Progress & sparklines: minimalist microcharts for portfolio preview
+
+Homepage — Detailed Composition
+-------------------------------
+Hero section
+- Purpose: quickly convey core value — start investing automatically with spare change or small recurring contributions
+- Layout: left column headline + supporting copy + CTAs; right column illustrative scene (abstract shapes and a card showing portfolio snapshot)
+- Headline example: "Invest small. Grow steadily."
+- Subheading: "Automated micro-investing built for beginners — pick a theme, set a plan, and watch it grow."
+- CTAs: Primary (Get started — leads to signup modal), Secondary (How it works — anchor link to explainer)
+- Trust band below: small logos "Backed by" or testimonials/ratings
+
+Feature strip (3 columns)
+- Column items: "Auto Contributions" (explain recurring), "Themed Portfolios" (green energy, tech, sustainable food), "Fractional Shares" (explain fractional ownership)
+- Each with an icon, 1‑line headline, 2‑3 line description
+
+How it works (4-step explainer)
+- Step 1: Create an account & choose a theme
+- Step 2: Link a bank account or top up a local wallet (local DB option for MVP)
+- Step 3: Set recurring rules or round‑ups
+- Step 4: Track performance and tweak allocations
+- Visual: numbered cards with short animations when scrolled into view
+
+Portfolio showcase (carousel)
+- Display 4–6 themed portfolios with allocation pie, top holdings samples, risk level, and expected fee
+- Each card has CTA "Invest in this theme" which opens an on-page overlay to configure amount/frequency
+
+Educational microcontent
+- Short tips & microlearning modules: "Why diversify?", "What is dollar-cost averaging?", "How do fees work?"
+- Inline tooltips and glossary
+
+Testimonials & credibility
+- 3 user quotes with small avatar and location
+- A small stat bar showing metrics: "Avg invest per user", "Avg monthly contribution", "User satisfaction"
+
+Footer CTA
+- Banner: "Ready to start? Create your account in under 3 minutes." with CTA
+
+Site map & additional pages overview (links should be present in global nav)
+- How it Works (in-depth)
+- Portfolios (catalog)
+- Learn (articles and guides)
+- Pricing & Fees
+- About / Team
+- Legal (privacy, terms)
+
+Design Patterns & Component States
+----------------------------------
+- Buttons: idle, hover, active, disabled, focus. Use scale and shadow subtly.
+- Forms: validation states: success (green border/icon), error (red border with message), neutral.
+- Cards: hover lift (translateY -4px), active overlay when selected.
+- Empty states: friendly illustration with microcopy and CTA to nudge users.
+
+Responsive Behavior
+-------------------
+- Mobile: single column stack; hero uses center-aligned headline and stacked CTAs.
+- Tablet: hero becomes two columns; feature grid becomes 2 columns if width < 900px.
+- Desktop: full 3-column layout where applicable; carousels convert to grid when large.
+
+Mobile-first considerations
+- Ensure hit targets are at least 44x44px
+- Sticky CTA (Invest Now) at bottom when user scrolls in dashboard
+
+Copy tone & voice
+-----------------
+- Friendly, plain English; avoid heavy financial jargon.
+- Use microcopy to explain terms and actions, e.g., "This is not financial advice — results are illustrative.".
+
+Part 1 ends here — Next: detailed page-by-page flows for account creation, deposit flows, portfolio management, recurring investments, and admin operations (Part 2).

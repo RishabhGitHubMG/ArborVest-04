@@ -1,0 +1,249 @@
+Micro-Invest Platform — Full Specification (Part 3 of 3)
+
+Part 3: Data Models, APIs, Local DB Setup, Dev Commands, Security & Deployment
+
+I. Data Model (Detailed)
+------------------------
+Entities and attributes (with types and notes):
+
+1) users
+- id: uuid (primary)
+- email: text unique
+- name: text
+- hashed_password: text (use bcrypt)
+- region: text (ISO2 code)
+- currency: text (ISO4217 code)
+- kyc_status: enum('none','pending','verified','rejected')
+- created_at: timestamp
+- updated_at: timestamp
+
+2) wallets
+- id: uuid
+- user_id: uuid -> users.id
+- balance_cents: integer (store micro-units; use integer to avoid float issues)
+- currency: text
+- created_at: timestamp
+- updated_at: timestamp
+
+3) portfolios
+- id: uuid
+- name: text
+- slug: text
+- theme: text
+- allocation_json: json (array of { asset_symbol, percentage })
+- fee_bps: integer (basis points)
+- risk_level: enum('conservative','balanced','growth')
+- min_invest_cents: integer
+- created_at, updated_at
+
+4) user_portfolios
+- id: uuid
+- user_id: uuid
+- portfolio_id: uuid
+- balance_cents: integer
+- created_at, updated_at
+
+5) orders
+- id: uuid
+- user_id: uuid
+- portfolio_id: uuid
+- type: enum('one_time','recurring')
+- amount_cents: integer
+- currency: text
+- recurrence_rule: text (RFC5545 or simple cron-like string)
+- status: enum('created','pending','executed','settled','failed','cancelled')
+- created_at, executed_at, settled_at
+
+6) transactions
+- id: uuid
+- order_id: uuid
+- user_id: uuid
+- amount_cents: integer
+- fee_cents: integer
+- provider_ref: text
+- status: enum('pending','completed','failed')
+- created_at, updated_at
+
+7) audit_logs
+- id: uuid
+- entity_type: text
+- entity_id: uuid
+- actor: text
+- action: text
+- metadata: json
+- created_at: timestamp
+
+II. API Endpoints (REST sketch)
+--------------------------------
+Auth & user
+- POST /api/auth/signup
+  - body: { email, password, name, region, currency }
+  - response: { user, token }
+- POST /api/auth/login
+- POST /api/auth/verify-email
+- POST /api/auth/forgot-password
+
+User
+- GET /api/me -> returns user profile
+- PATCH /api/me -> update profile fields
+
+Wallet & funding
+- GET /api/wallet -> balance & recent transactions
+- POST /api/wallet/deposit -> body { amount_cents, currency, method } (for local wallet: instant)
+- POST /api/wallet/withdraw -> body { amount_cents, destination }
+
+Portfolios & orders
+- GET /api/portfolios -> list
+- GET /api/portfolios/:slug -> details
+- POST /api/orders -> create order (one_time or recurring)
+- GET /api/orders -> list user's orders
+- POST /api/orders/:id/cancel
+
+Admin
+- GET /api/admin/users
+- GET /api/admin/orders
+- POST /api/admin/portfolios -> create/edit
+
+III. Local Database Setup (SQLite for local dev)
+-----------------------------------------------
+Rationale: SQLite is file-based, requires no external service, and is sufficient for local development and demos.
+
+Schema migration approach:
+- Use a simple migration runner (node script or lightweight migration tool) that runs SQL files in order.
+
+Example commands (package.json scripts):
+- "db:init": create DB and run migrations
+- "db:seed": seed demo accounts and portfolios
+- "db:reset": drop and recreate DB
+
+Seed dataset:
+- Create a demo user: demo@arborvest.test with password 'DemoPass123' (hashed in seed script)
+- Seed 4 portfolios: "Green Economy", "Global Tech", "Healthcare Growth", "Emerging Markets"
+- Seed allocations and 10–20 simulated transactions per portfolio for demo charts
+
+IV. Recurring Engine Implementation Notes
+-----------------------------------------
+- For local dev, implement a lightweight scheduler using node-cron or a simple setInterval loop in server process.
+- Production recommendation: run scheduled jobs via a dedicated worker or cron on a serverless platform or managed job system.
+
+Execution steps:
+1) Cron runs at 00:10 UTC daily.
+2) Query recurring orders with next_execution_date <= today and enabled.
+3) For each order: create an order row, check wallet balance, debit wallet, allocate to portfolio.
+4) Record transactions and update holdings.
+5) Publish events to internal event bus (for notifications)
+
+V. Holdings & allocation simulator
+----------------------------------
+- For MVP, simulate fractional share purchases: compute units = amount / price_of_asset; store holdings as decimal with 8 digits of precision or store micro-shares as integer.
+- Price feeds: for demo mode, use static CSV or sampled historical data. In production, fetch price from market data APIs.
+
+VI. Security & Compliance
+-------------------------
+- Hash passwords with bcrypt (salted) and strong work factor.
+- Use HTTPS everywhere and enforce HSTS.
+- Store secrets in environment variables.
+- Input validation and strict schema checks for API payloads.
+- Rate limit authentication endpoints to prevent brute force.
+- Audit logging for financial actions.
+- Optional: Integrate KYC provider for user verification in production.
+
+VII. Testing Strategy
+---------------------
+- Unit tests: test core business logic (order processing, recurring engine, allocation math)
+- Integration tests: endpoints and DB interactions using in-memory SQLite or test DB
+- E2E tests: simulate user flows using Playwright (signup, deposit, invest, recurring execution)
+- Accessibility tests: axe-core or Playwright a11y checks
+
+VIII. Monitoring & Observability
+-------------------------------
+- Use Sentry for error monitoring and attach user context to exceptions.
+- Export metrics (Prometheus format) for job queue sizes, DB health, and scheduled job runs.
+- Application logs: structured JSON logs with contextual fields (request_id, user_id)
+
+IX. Developer setup & local run instructions
+-------------------------------------------
+Prereqs:
+- Node.js 18+
+- npm
+- sqlite3 (CLI optional)
+
+Steps:
+1) Clone the repository
+2) npm install
+3) cp .env.example .env and fill environment variables (JWT secret, DB file path, email SMTP stub configuration)
+4) npm run db:init
+5) npm run db:seed
+6) npm start
+
+Local debug helpers
+- /scripts/reset_db.sh — removes sqlite db file and re-runs migrations and seeds
+- /scripts/seed_demo.sh — seeds demo users and portfolios
+
+X. Preferences file for currency / region choices (local storage / JSON file)
+---------------------------------------------------------------------------
+Provide a simple JSON file stored in the local DB or in a config folder for application-level defaults.
+
+Example: config/preferences.json
+{
+  "default_region": "auto", // auto detects from browser or device locale
+  "default_currency": "USD",
+  "available_currencies": ["USD","EUR","GBP","INR","NGN","BRL"],
+  "supported_regions": [{ "code": "US", "currency": "USD" }, { "code": "EU", "currency": "EUR" }, { "code": "GB", "currency": "GBP" }]
+}
+
+UI behavior: when user signs up, show a selector with these options and preview of amounts. Persist selection to user profile and wallet currency.
+
+XI. Sample CLI commands and dev utilities
+-----------------------------------------
+- npm run migrate
+- npm run seed
+- npm run dev (run both server and scheduler in dev mode)
+- npm run test:unit
+- npm run test:e2e
+
+XII. Deployment & Hosting
+-------------------------
+- For a local-first MVP, host back-end on a simple VPS or Fly.io and static front-end on Netlify/Vercel.
+- Use CI (GitHub Actions) to run tests and build artifacts. Example pipelines:
+  - On PR: run lint, unit tests
+  - On push to main: run tests, build, and deploy to staging
+
+XIII. Backups & maintenance
+---------------------------
+- For local DB, automated snapshot copies of sqlite file.
+- In production, use managed Postgres with automated backups.
+
+XIV. Post-launch roadmap
+------------------------
+- Integrate Plaid for bank linking and Stripe for payment processing
+- Add KYC provider for regulatory compliance
+- Add tax reports and export functionality
+- Mobile apps (React Native or native) for push notifications
+
+XV. Appendices
+-------------
+A) Example SQL for SQLite table creation (abbreviated):
+CREATE TABLE users (id TEXT PRIMARY KEY, email TEXT UNIQUE, name TEXT, hashed_password TEXT, region TEXT, currency TEXT, kyc_status TEXT DEFAULT 'none', created_at DATETIME);
+
+B) Seed example for portfolios (JSON):
+[{
+  "name": "Green Economy",
+  "theme": "sustainable energy and clean tech",
+  "allocation": [{"asset_symbol":"ETF-CLN","percentage":50},{"asset_symbol":"ETF-SOL","percentage":30},{"asset_symbol":"BOND-GRN","percentage":20}],
+  "fee_bps": 25,
+  "risk_level": "balanced"
+}, ...]
+
+C) Choosing local database vs remote:
+- Local SQLite is great for rapid prototyping but not for concurrent production workloads.
+- Plan to migrate to Postgres when moving to production.
+
+XVI. Next steps I will perform if you want me to implement the product in code
+-------------------------------------------------------------------------------
+1) Create UI scaffolding: header, footer, home page with hero, features, and footer (matching Part 1 design tokens).
+2) Implement local SQLite schema and seed script.
+3) Add basic authentication (email+password) and dashboard pages.
+4) Implement local deposit simulation and recurring engine for demo mode.
+
+End of Part 3 — all three parts together form the comprehensive specification and developer guide for ArborVest, the micro-investment platform. The docs folder now contains part1/part2/part3 with the full specification and developer guidance. If you want, I can now scaffold the project code for the landing page and local DB seeding next.

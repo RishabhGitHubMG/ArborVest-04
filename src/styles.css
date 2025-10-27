@@ -1,0 +1,100 @@
+@import url("https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Inter:wght@400;500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Color System */
+  --bg: 210 27% 98%;
+  --surface: 210 22% 100%;
+  --ink: 215 20% 12%;
+  --muted: 215 12% 60%;
+  --primary: 220 88% 52%;
+  --primary-600: 220 85% 45%;
+  --accent: 150 60% 45%;
+  --danger: 5 85% 57%;
+  --success: 145 62% 36%;
+
+  /* Elevation & Radius */
+  --r-sm: 6px;
+  --r-md: 10px;
+  --r-lg: 16px;
+
+  /* Shadows */
+  --shadow-card: 0 6px 20px rgba(17, 24, 39, 0.06);
+}
+
+@layer base {
+  html {
+    @apply scroll-smooth;
+  }
+
+  body {
+    @apply bg-bg text-ink font-sans antialiased;
+  }
+
+  h1 {
+    @apply font-serif text-h1 font-bold;
+  }
+
+  h2 {
+    @apply font-serif text-h2 font-bold;
+  }
+
+  h3 {
+    @apply font-serif text-h3;
+  }
+
+  p {
+    @apply leading-[1.5];
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply px-5 py-3 bg-primary text-white rounded-[var(--r-md)] font-semibold hover:bg-primary-600 transition disabled:opacity-50 disabled:cursor-not-allowed disabled:hover:bg-primary;
+  }
+
+  .btn-outline {
+    @apply px-5 py-3 border border-ink/20 text-ink rounded-[var(--r-md)] font-semibold hover:bg-surface transition disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .btn-ghost {
+    @apply text-primary font-semibold hover:underline transition disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .btn-danger {
+    @apply px-5 py-3 bg-danger text-white rounded-[var(--r-md)] font-semibold hover:opacity-90 transition disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .card {
+    @apply bg-surface rounded-[var(--r-md)] shadow-card p-4;
+  }
+
+  .card-lg {
+    @apply bg-surface rounded-[var(--r-lg)] shadow-card p-6;
+  }
+
+  .input-field {
+    @apply w-full px-4 py-2 border border-ink/20 rounded-[var(--r-md)] font-sans text-ink placeholder-muted focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent;
+  }
+}
+
+@layer utilities {
+  .text-muted {
+    color: hsl(var(--muted));
+  }
+
+  .truncate-text {
+    @apply line-clamp-2 overflow-hidden text-ellipsis;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    * {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}

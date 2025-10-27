@@ -1,0 +1,33 @@
+ArborVest — Blog (Complete Text Content)
+
+Meta:
+Title: Blog — Insights on investing and personal finance
+Description: Articles covering investing basics, portfolio construction, thematic investing, market commentary, and product updates.
+
+Headline: Insights & stories from ArborVest
+Lead: Read practical articles and updates designed to help you become a better investor.
+
+Example article teasers
+1) "Why start investing with small amounts?" — Explains compounding and habit formation.
+2) "Understanding themed portfolios" — How we choose themes and construct allocations.
+3) "Tax basics for new investors" — Simple tax considerations to keep in mind.
+
+Article page copy structure
+- Title, author, date
+- Lead paragraph
+- Body with subheadings, examples, and takeaway bullets
+- CTA at end: "Related lessons" linking to Learn center
+
+Editorial guidelines
+- Tone: educational, conversational, fact-checked
+- Length: 600–1200 words per article
+- Accessibility: include descriptive headings, alt text for images, and transcripts for embedded audio
+
+Complete Blog page body copy (verbatim)
+[Headline]
+Insights & stories from ArborVest
+
+[Lead]
+Read practical articles and updates designed to help you become a better investor.
+
+[End of Blog content]

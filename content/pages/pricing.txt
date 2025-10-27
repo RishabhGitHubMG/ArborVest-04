@@ -1,0 +1,51 @@
+ArborVest — Pricing & Fees Page (Complete Text Content)
+
+Meta:
+Title: Pricing — Transparent fees and costs
+Description: Clear explanation of ArborVest fees, underlying fund fees, and a fee calculator to help users estimate costs.
+
+Headline: Transparent pricing that grows with you
+Lead: We keep fees simple: a small annual management fee and any underlying fund expenses. Use the fee calculator to estimate costs based on your balance and contribution frequency.
+
+Fee summary (simple bullets)
+- Platform management fee: 0.25% annually (example)
+- Underlying fund fees: disclosed per portfolio (ranges shown next to each portfolio)
+- Transaction fees: none for local demo deposits; third-party processors may charge network fees in production.
+
+Fee calculator copy
+Title: Estimate your annual cost
+Inputs: Average balance ($), Monthly contribution ($)
+Output text: "Estimated annual platform fee: $X. Estimated total fees including underlying funds: $Y"
+Microcopy: "This is an estimate. Actual fees depend on portfolio composition and fund expense ratios."
+
+Billing & payment microcopy
+- Billing cycle: Fees are accrued daily and billed monthly (or deducted from wallet balance) depending on your preferences.
+- Invoice access: "View billing history" link in account settings.
+
+Free tier & premium tier copy (if offering tiers)
+- Free plan: 0.25% management fee, basic portfolios, micro-lessons
+- Premium plan: 0.15% management fee, access to premium portfolios, tax reporting, priority support — monthly subscription $X (example)
+- CTA for upgrade: "Upgrade to Premium"
+
+Discounts & referral copy
+- "Refer a friend: Both you and your friend receive 1 month of Premium free when they fund their account with $25+" (example)
+
+Legal & transparency copy
+- "All fees are disclosed in the portfolio page. We do not charge hidden spreads. Underlying fund fees (expense ratios) are charged by the funds themselves and are shown next to each portfolio."
+
+Complete pricing page body copy (verbatim)
+[Headline]
+Transparent pricing that grows with you
+
+[Lead]
+We keep fees simple: a small annual management fee and any underlying fund expenses.
+
+[Fee bullets]
+Platform management fee: 0.25% annually (example)
+Underlying fund fees: disclosed per portfolio
+Transaction fees: none for local demo deposits; third-party processors may charge network fees in production.
+
+[Calculator]
+Estimate your annual cost: Average balance [$____], Monthly contribution [$____] => Estimated annual platform fee: $X
+
+[End of Pricing page content]

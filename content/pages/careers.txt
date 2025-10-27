@@ -1,0 +1,42 @@
+ArborVest — Careers Page (Complete Text Content)
+
+Meta:
+Title: Careers — Join the ArborVest team
+Description: Learn about open roles, culture, and how to apply. ArborVest values diversity, remote-friendly work, and mission-driven people.
+
+Headline: Join our team — build accessible finance
+Lead: We’re a small, mission-driven team building tools to help beginners invest with confidence. We value empathy, ownership, and a human-centered approach.
+
+Why work with us
+Bullets:
+- Remote-friendly and flexible hours
+- Competitive compensation and equity
+- Small, fast-moving team with big impact
+- Learning stipend and career development
+
+Open roles (example entries)
+- Senior Frontend Engineer — focus on product UX and robust client code
+- Backend Engineer — build reliable job processing and data pipelines
+- Product Designer — craft delightful, accessible product experiences
+- Research Analyst — support portfolio research and thematic construction
+
+How to apply
+- Email: careers@arborvest.example
+- Include: resume, short note on why you’re interested, and a link to work samples
+
+Recruitment process
+- Stage 1: Recruiter call
+- Stage 2: Technical exercise or portfolio review
+- Stage 3: Final interview with leadership
+
+Culture & diversity
+- Statement: "We are committed to building an inclusive workplace. Candidates from all backgrounds are encouraged to apply."
+
+Complete Careers page body copy (verbatim)
+[Headline]
+Join our team — build accessible finance
+
+[Lead]
+We’re a small, mission-driven team building tools to help beginners invest with confidence.
+
+[End of Careers complete text]

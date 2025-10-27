@@ -1,0 +1,79 @@
+ArborVest — Dashboard Page (Complete Text Content)
+
+Meta:
+Title: Dashboard — Your investments at a glance
+Description: The dashboard provides a snapshot of your balances, active portfolios, recent transactions, and quick actions to invest or update recurring rules.
+
+Top banner copy
+Welcome back, {firstName} — Your progress this month
+Snapshot microcopy: "Total balance, change vs 30 days, and quick access to deposit, withdraw, or invest."
+
+Quick actions area
+Buttons: Deposit, Invest, Set up Recurring, Withdraw
+Microcopy under buttons: "Deposits to the local wallet are instant in demo mode. For production, follow the bank link instructions."
+
+Portfolio summary list (card text)
+Each card includes:
+- Portfolio name (e.g., Green Economy)
+- Current value: $X.XX
+- Change (24h / 30d): +X% or -X%
+- Allocation mini-pie alt text: "Allocation pie for [portfolio name]: 50% ETFs, 30% REITs, 20% bonds"
+- Action: View details
+
+Portfolio detailed view copy
+Title: Green Economy — Portfolio overview
+Sections:
+- Overview: portfolio objective and recent performance summary
+- Holdings table: columns: asset, symbol, quantity, current_value, percentage_of_portfolio
+- Performance chart explanatory text: "Performance chart shows simulated historical values. Past performance is not indicative of future results."
+- Rebalance notes: "ArborVest rebalances quarterly by default. You may request a manual rebalance for custom allocations."
+
+Recent activity feed copy
+Headline: Recent activity
+Each item microcopy examples:
+- "$10 deposited into local wallet (demo mode) — Completed"
+- "Recurring order executed: $5 to Global Tech — Executed"
+- "Portfolio rebalanced: Green Economy — Completed"
+
+Settings highlights (linked from dashboard)
+- Profile, Security, Funding Methods, Preferences
+- Preferences snippet: preferred currency: USD, region: United States (link to change)
+
+Notifications & alerts copy
+- Example alerts: "Deposit failed — please ensure your funding source is valid." "Recurring payment succeeded" "Security alert: new device login".
+
+Onboarding tour text (for first-session overlay)
+Step 1: Welcome — "Here is your dashboard. Your total balance is shown at the top."
+Step 2: Portfolios — "Your active portfolios appear here; click to view details or invest more." 
+Step 3: Quick actions — "Use Deposit to add funds to your wallet and Invest to create one-time or recurring investments." 
+Button text: "Got it" / "Next" / "Finish tour"
+
+Empty states copy (no portfolio investments)
+Headline: You haven't invested yet
+Body: "Start with a $5 demo investment to explore how ArborVest works. Click 'Invest' to select a portfolio and choose a recurring or one-time amount."
+CTA: "Explore portfolios"
+
+Accessibility notes
+- Charts: provide numeric data tables as an accessible alternative via a "View data" button.
+- Keyboard: ensure tab order focuses markers like Invest, Deposit.
+
+Complete dashboard page body copy (verbatim for UI templates)
+[Top banner]
+Welcome back, {firstName} — Your progress this month
+Total balance: $X.XX • 30-day change: +X%
+
+[Quick actions]
+Deposit — Add funds to your wallet (demo mode: instant)
+Invest — Choose a theme and amount
+Set up Recurring — Create an automated schedule
+Withdraw — Request a withdrawal
+
+[Portfolios list example]
+Green Economy — $123.45 — +2.4% (30d)
+Global Tech — $54.67 — -1.2% (30d)
+
+[Recent Activity]
+$10 deposited into local wallet (demo mode) — Completed
+Recurring order executed: $5 to Global Tech — Executed
+
+[End of Dashboard complete text]

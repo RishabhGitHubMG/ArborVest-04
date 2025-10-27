@@ -1,0 +1,38 @@
+ArborVest — Error Pages & Empty States (Complete Text Content)
+
+404 Not Found page
+Headline: Page not found
+Body: Oops — we can’t find that page. It may have moved or the link may be broken.
+Helpful actions:
+- "Return to Home" button
+- "Search" field (optional)
+- "Contact Support" link if you believe this is an error
+
+500 Server Error page
+Headline: Something went wrong
+Body: We're sorry — something went wrong on our end. Please try again later. If the problem persists, contact support and quote the error code shown.
+Microcopy: "Error ID: {errorId}"
+
+Maintenance page
+Headline: We'll be back soon
+Body: ArborVest is currently undergoing scheduled maintenance. We’ll be back online shortly. Sign up for status updates or check back later.
+
+Empty state examples
+- No investments yet: "Start with a $5 demo investment to explore how ArborVest works."
+- No linked bank accounts: "Link a bank account to enable deposits and withdrawals."
+
+Accessibility & UX notes
+- Keep error language human and actionable.
+- Provide clear next steps (home, help, contact).
+
+Complete Error pages body copy (verbatim)
+[404]
+Page not found — Return to Home or Contact Support
+
+[500]
+Something went wrong — Try again later or contact support with Error ID
+
+[Maintenance]
+Scheduled maintenance — We'll be back soon
+
+[End of Error pages content]

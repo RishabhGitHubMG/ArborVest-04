@@ -1,0 +1,73 @@
+ArborVest — Legal & Admin (Complete Text Content)
+
+Part A — Legal Pages (Privacy & Terms)
+
+Privacy Policy (summary & key clauses)
+Headline: Privacy policy — How we handle your data
+Lead: This policy outlines what data we collect, why we collect it, and how we protect it. For demo/local mode, data is stored locally; in production we use secure, encrypted databases and partner services.
+
+Key points:
+- Data collected: Email, name, region, currency, hashed password, and activity logs. Financial transaction data is recorded in transaction tables for operational purposes.
+- Data use: To provide service, process transactions, and improve product. We do not sell personal data.
+- Data sharing: We may share limited data with service providers (custodians, payment processors) under strict contracts.
+- Security: Encryption at rest and in transit, periodic audits, access controls.
+- Rights: Users can request data access, correction, or deletion by contacting support.
+
+Terms of Service (summary)
+Headline: Terms of Service — Use of ArborVest
+Lead: Using ArborVest implies acceptance of our terms. For demo mode, funds are simulated. In production, real money and custodial services will apply additional terms.
+
+Clauses to include:
+- Eligibility: Users must be of legal age in their jurisdiction.
+- Services: Description of platform services and disclaimers about investment risk.
+- Fees: Clear statement of fees and billing practices.
+- Liability: Limits of liability and indemnification clauses.
+- Governing law: Default to a jurisdiction (e.g., State of Delaware) but allow region-specific variations.
+
+Contact for legal inquiries
+- Email: legal@arborvest.example
+
+Part B — Admin Panel (text and page content for the admin interface)
+
+Admin dashboard headline: ArborVest Admin — Manage users and portfolios
+
+Admin home copy:
+Overview: Quick metrics: user count, active wallets, pending orders, failed jobs.
+Content: "Use the left nav to manage users, portfolios, orders, and system health."
+
+Users page copy (table columns and microcopy):
+Columns: user id, email, name, region, currency, kyc_status, wallet_balance, actions
+Row actions: View ledger, Reset password, Flag for KYC, Impersonate (for support)
+
+Portfolios manager copy:
+Header: Create or edit a portfolio
+Fields: Name, Slug, Theme description, Allocation (editable rows), Fee BPS, Min investment, Risk level, Published toggle
+Help text: "Allocations must sum to 100%. Changes will trigger a scheduled rebalance for affected user portfolios if enabled."
+
+Orders & transactions queue copy:
+Header: Orders queue
+Columns: order id, user, portfolio, amount, status, created_at, executed_at, actions
+Row actions: Retry execution, Cancel order, View logs
+
+System health & jobs copy:
+Headline: Scheduled jobs & workers
+Details: Last run timestamp, number of processed recurring orders, failed job count, average processing time
+Controls: Run scheduled job now (admin action), view logs for last 7 days
+
+Admin security & audit copy:
+- "Every administrative action is logged. Use the audit logs view to search by entity and actor."
+
+Support tools copy:
+- "Use impersonate mode to view the product from the user's perspective. This is only for authorized admins and is audited."
+
+Complete legal and admin page body copy (verbatim)
+[Privacy summary]
+We collect minimal data to operate the service. For demo/local mode, data is stored in the local database and is not financial-grade.
+
+[Terms summary]
+Using ArborVest constitutes agreement with our terms. Investments carry risk; ArborVest is not a licensed investment advisor in demo mode.
+
+[Admin copy]
+ArborVest Admin — Manage users, portfolios, and orders. Use caution when performing financial operations in production.
+
+End of Legal & Admin content file.

@@ -1,0 +1,42 @@
+ArborVest — Onboarding Flow (Complete Text Content)
+
+Meta:
+Title: Onboarding — Get started with ArborVest
+Description: Step-by-step onboarding content to guide new users through profile setup, risk profile, and funding preferences.
+
+Welcome step
+Headline: Welcome to ArborVest
+Body: We’ll guide you through a few quick steps to personalize your experience: choose region and currency, pick a risk profile, and set up funding. This should take under 3 minutes.
+CTA: "Let’s get started"
+
+Profile step
+Labels and microcopy:
+- Full name — "How should we address you?"
+- Display name (optional) — "Public name" (used in testimonials only with consent)
+- Region — "Where are you located?"
+- Currency — "Preferred currency for display"
+
+Risk questionnaire step
+Headline: Tell us about your goals
+Questions:
+- "What is your investment goal?" Options: Save for retirement, grow wealth, learn investing, other.
+- "What is your time horizon?" Options: <1 year, 1–5 years, 5–10 years, 10+ years
+- "How comfortable are you with volatility?" Options: Low, Medium, High
+Microcopy: "Your answers shape a recommended portfolio. You can always change it later."
+
+Funding preference step
+Headline: Choose how you'll fund ArborVest
+Options:
+- Demo wallet (instant) — "Practice with a simulated balance"
+- Link bank (production) — "Secure bank linking for real deposits"
+Microcopy: "If you choose demo mode, you can switch to real funding anytime."
+
+Recap & finish
+Headline: All done — start investing
+Body: "We generated a recommended portfolio based on your preferences. You can invest now or explore the Learn center to understand the strategy."
+CTA: "Go to dashboard" or "Invest now"
+
+Accessibility notes
+- Use clear progress indicators and allow keyboard navigation through steps.
+
+End of Onboarding complete text

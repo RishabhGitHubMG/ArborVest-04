@@ -1,0 +1,49 @@
+ArborVest — Account Settings Page (Complete Text Content)
+
+Meta:
+Title: Settings — Manage your account and preferences
+Description: Update profile, security settings, funding methods, notification preferences, and display currency.
+
+Settings Overview
+Headline: Account settings
+Lead: Manage your profile, security, funding methods, and preferences from this page.
+
+Profile section
+- Full name
+- Display name
+- Email (non-editable without reverify)
+- Region & currency selection
+Microcopy: "Changing region or currency updates how amounts are displayed. Some funding options may vary by region."
+
+Security section
+- Change password — current password and new password fields
+- Two-factor authentication — enable/disable and setup instructions
+- Active sessions — list devices with "Log out" option
+Microcopy: "We recommend enabling 2FA for higher security."
+
+Funding methods
+- Local wallet: balance and top-up button
+- Bank accounts (production): list linked accounts with last 4 digits and remove option
+- Microcopy: "For demo mode, deposits are simulated."
+
+Notifications
+- Email: account, transaction, marketing toggles
+- In-app: new features, product updates toggles
+- Microcopy: "You can change these preferences at any time."
+
+Privacy & data
+- Data export: "Request your data" button
+- Delete account: "Close account" with warning
+
+Billing & invoices
+- View billing history and download invoices
+- Manage subscription (if premium) — upgrade/downgrade
+
+Complete Settings page body copy (verbatim)
+[Headline]
+Account settings
+
+[Lead]
+Manage your profile, security, funding methods, and preferences from this page.
+
+[End of Settings complete text]

@@ -1,0 +1,36 @@
+ArborVest — Support Center (Complete Text Content)
+
+Meta:
+Title: Support Center — Help articles and contact options
+Description: Central hub for help articles, troubleshooting guides, and contact methods for support.
+
+Headline: Support Center — Find answers and get help
+Lead: Search our Help Center for common questions or reach out to our support team if you need personal assistance.
+
+Search & categories
+- Search placeholder: "Search help articles"
+- Categories: Account, Funding, Investing, Fees, Security, Technical
+
+Top articles (copy snippets)
+- How to fund your wallet
+- Understanding your dashboard
+- How recurring investments work
+- Managing your profile and security
+
+Contact & escalation
+- If you can’t find an answer, use the contact form on the Contact page or email support@arborvest.example
+- Escalation: For security or fraud concerns, title your message "Security — Urgent" and include relevant account details.
+
+Self-service tools
+- Reset password
+- Export transaction history
+- Manage recurring investments
+
+Complete Support Center body copy (verbatim)
+[Headline]
+Support Center — Find answers and get help
+
+[Lead]
+Search our Help Center for common questions or reach out to our support team if you need personal assistance.
+
+[End of Support Center content]

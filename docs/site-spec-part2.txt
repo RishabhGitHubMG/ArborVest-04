@@ -1,0 +1,132 @@
+Micro-Invest Platform — Full Specification (Part 2 of 3)
+
+Part 2: Page-by-Page UX Flows, States & Interaction Details
+
+Global behavior & conventions
+-----------------------------
+- All form interactions are optimistic UI when safe (e.g., storing local preferences). For critical operations (deposits, withdrawals) show accurate pending state and await confirmation.
+- Every page includes a persistent breadcrumb or page title for orientation.
+- User identity states: Guest, Registered (email confirmed), Verified (KYC complete), Funded (has balance > 0)
+
+1) Landing / Home
+- Summary: described in Part 1
+- Interaction: hero CTAs lead to a lightweight signup modal; "How it works" anchors scroll to in-page explainer.
+
+2) Signup & Onboarding flow
+- Step 0: Email collection & password (or social OAuth optional). Require email verification for critical flows.
+- Step 1: Basic profile — full name, date of birth (optional for MVP), region & currency chooser (user must pick region/currency before funds)
+    - Provide toggles/options: USD (United States), EUR (Europe), GBP (United Kingdom), INR (India), NGN (Nigeria), BRL (Brazil). Allow selection and show how amounts will display.
+    - Default selection: show probable region by device locale but allow manual override.
+- Step 2: Quick questionnaire to choose risk profile (Conservative / Balanced / Growth). These map to recommended allocation templates but users can change them.
+- Step 3: Funding preference — link bank account (production) or use local wallet (MVP). For local DB MVP, allow adding funds manually via test deposit simulation.
+- Step 4: Tour overlay of dashboard (skipable)
+
+Detailed Signup UX notes
+- Inline validation on email and password strength.
+- Show password strength meter with suggestions.
+- Accessibility: allow screen readers to navigate and detect errors programmatically.
+
+3) Login & Account Recovery
+- Login: email + password; remember device option.
+- 2FA: optional enhancement (SMS or authenticator) — allow enabling from settings.
+- Recovery: email-based reset with secure links; short expiration window.
+
+4) Dashboard (main authenticated landing)
+- Top: welcome banner with quick snapshot: total balance, 30-day change, quick actions (Deposit, Withdraw, Set Recurring)
+- Middle left: portfolio list with small cards for each active portfolio (allocation pie, value, P/L).
+- Middle right: recent transactions and notifications.
+- Bottom: insights & education modules recommended based on user profile.
+- Quick actions floating button for "Invest" that opens a modal to choose theme and amount.
+
+Dashboard interaction details
+- Clicking a portfolio card expands the portfolio view with holdings, allocation breakdown, performance chart (line chart 1Y/6M/3M/1M/1W), trade history.
+- Users can set recurring investments per portfolio: weekly, biweekly, monthly, custom date, or round-ups.
+- Round-ups: link to a debit method and set rounding preference (nearest dollar, nearest 5/10) and cap per month.
+
+5) Portfolios page (catalog)
+- Grid of curated themes with filters: risk, fee, minimum amount, sustainability score.
+- Each portfolio detail page includes: objective, allocation table (asset class + percent), top 10 holdings, historical performance (chart), fees, risk rating, and CTA invest button.
+- Users can compare up to 3 portfolios side-by-side.
+
+6) Portfolio detail & allocation editor
+- Allow advanced users to adjust allocations within constraints (min/max per asset class).
+- If user adjusts allocations, show a summary of differences and estimated impact.
+- Save as custom portfolio option.
+
+7) Funding flow (Deposit / Withdraw)
+- Funding stepper:
+  - Step 1: Choose method: local wallet (MVP) or bank link (production). For local DB MVP, show manual steps to add funds via simulated transfer.
+  - Step 2: Choose amount & source (if linked bank accounts exist) and whether it’s one-time or recurring.
+  - Step 3: Confirm details & fees. If ACH/Stripe present, show expected settlement times.
+  - Step 4: Processing page with status & next steps. For local DB MVP, process instantly in sandbox mode.
+- Withdrawal flow includes security checks and potential hold times.
+
+Local Database specifics for MVP
+- Since you requested local database, we will use an embedded SQLite database for dev and a JSON seed/local storage option for purely front-end mock mode.
+- Local DB schema (simplified):
+  - users (id, email, name, hashed_password, region, currency, created_at)
+  - wallets (id, user_id, balance_cents, currency)
+  - portfolios (id, name, theme, allocation_json, fee_bps)
+  - user_portfolios (id, user_id, portfolio_id, balance_cents)
+  - orders (id, user_id, type, amount_cents, status, created_at, executed_at)
+  - transactions (id, user_id, order_id, amount_cents, fee_cents, status, created_at)
+
+- For local dev, provide easy commands to reset DB and seed demo data.
+
+8) Recurring investments engine
+- Scheduling options: cron-like internal scheduler that runs daily and executes pending recurring orders.
+- Execution pipeline: read recurring orders, create an order record, debit wallet (or queue for ACH), allocate to portfolio (simulate buy), create transaction and update holdings.
+- Error handling: retries with exponential backoff, notify user on failed attempt, place order in hold state after X retries.
+
+9) Transaction & Order lifecycle
+- States: created -> pending -> executed -> settled -> failed -> reversed
+- Each transition recorded in audit logs with timestamps and metadata (source, reason, provider response)
+
+10) Notifications & emails
+- Trigger points: successful signup, verification, deposit success/failure, recurring execution success/failure, large portfolio changes, security alerts.
+- Email templates must be short, plain-text fallback and HTML.
+- In-app notifications center shows recent activity with read/unread state.
+
+11) Learn center & interactive help
+- Short articles and interactive lessons: 1–3 minute reads with illustrations.
+- Glossary modal available across product to explain terms like "fractional share", "allocation", "expense ratio".
+- Tooltips for inline explanations and "Learn more" links.
+
+12) Pricing & fees page
+- Transparency is key: list platform fee, management fee, and any third-party fees.
+- Provide cost calculator: estimate fees for user-defined amount and frequency.
+
+13) Settings & account management
+- Profile: display name, contact info, region/currency selection, localization formatting preview.
+- Security: password, 2FA toggles, device list and revoke session.
+- Funding methods: manage bank accounts (production), manage local wallet (MVP): top up, view ledger.
+- Preferences: notification preferences, default currency presentation, rounding options.
+
+14) Admin panel (basic for MVP)
+- User list with filters and quick actions: view wallet, reset password, flag for KYC.
+- Portfolio manager: create/edit portfolio definitions and allocations.
+- Orders queue: view pending/failed orders with retry controls.
+- System metrics & health dashboard: scheduled tasks, DB size, error rates.
+
+15) Error pages & handling
+- 404: friendly illustration, search box, primary CTA back to Home
+- 500: apology text, error id for support, link to contact support
+- Inline request failures display contextual error and suggested next steps (retry, contact support)
+
+16) UX edge cases & graceful degradation
+- Offline/unstable network: continue to show cached data; disable critical actions that require network and show contextual messages.
+- Rate limiting: show an informative message and suggested retry times.
+- Permissions: explicit messages for forbidden actions.
+
+Wireframes & visual rhythm suggestions
+--------------------------------------
+- Desktop width: 1280px grid with 12 columns
+- Mobile: single column stack with persistent bottom CTA for core actions
+- Rhythm: use 8px increment for spacing to ensure consistent visual balance
+
+Interaction microcopy samples
+-----------------------------
+- Invest modal: "Choose a theme and the amount you’d like to invest. You can change or cancel recurring investments at any time."
+- Confirmation: "You're all set! Your order is scheduled and will be executed on the next business day." 
+
+Part 2 ends here — Part 3 will include API and data model details, local DB schema and commands, developer setup, deployment and monitoring instructions, test plans, and a sample JSON preferences file for currency/region choices.

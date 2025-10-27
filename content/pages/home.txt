@@ -1,0 +1,126 @@
+ArborVest — Home Page (Complete Text Content)
+
+Meta:
+Title: ArborVest — Invest Small, Grow Steady
+Description: ArborVest helps beginners invest automatically in themed, diversified portfolios using micro investments. Set up recurring contributions or round-ups, choose themes like Green Energy or Global Tech, and start building long-term habits.
+Keywords: micro-investing, fractional shares, recurring investments, themed portfolios, beginner investing
+
+Structured data (for SEO):
+{"@context":"https://schema.org","@type":"WebSite","name":"ArborVest","url":"https://your-domain.example","description":"ArborVest — Micro-investing for beginners"}
+
+Hero (Primary Text)
+Headline: Invest small. Grow steady.
+Subheadline: Start with pocket change and build an investing habit that compounds over time. Choose a theme, set a plan, and let ArborVest handle the rest.
+Primary CTA: Get started — Create your free account
+Secondary CTA: How it works — Learn the basics
+
+Hero microcopy (below CTAs):
+"Everything you need to start investing in minutes — no experience required. Low minimums, transparent fees, and educational tips woven into every step."
+
+Trust band (under hero):
+"Trusted by thousands of first-time investors" • Rating: 4.8/5 average • "Backed by modern security practices"
+
+Hero visual description (for designers / devs):
+A polished card on the right with a live demo snapshot: total balance, 30-day change (green/red), and a miniature portfolio pie chart. Use soft shadows and primary blue accent. The illustration complements the headline without clutter.
+
+Section: Core benefits (three columns)
+1) Auto Contributions
+Title: Automatic contributions that fit your life
+Body: Schedule weekly, biweekly, or monthly deposits — even round-ups from purchases. ArborVest will batch and invest tiny amounts into your chosen portfolios.
+Microcopy: "Start at just $1 per week or choose a monthly amount."
+
+2) Themed Portfolios
+Title: Invest in themes you care about
+Body: Curated portfolios for Green Energy, Global Tech, Healthcare Innovation, and Emerging Markets. Each portfolio is balanced for risk and aimed for long-term growth.
+Microcopy: "Each theme shows allocations, major holdings, and risk level."
+
+3) Fractional Shares
+Title: Get fractional ownership
+Body: ArborVest purchases fractional shares so every dollar goes to work. You don't need to buy whole shares to participate in large companies.
+Microcopy: "Own pieces of big holdings with any investment amount."
+
+Section: How it works (4 steps)
+Step 1: Create an account — Email, password, and brief profile. Choose your preferred currency and region during signup.
+Step 2: Choose a theme — Browse curated portfolios and pick one that matches your goals.
+Step 3: Fund your wallet — Add funds via the local wallet or connect a bank (for production integrations). For local deployment, use the built-in mock deposit that records instant balance in your local database.
+Step 4: Track and grow — Monitor progress, adjust recurring rules, and read micro-lessons to learn more.
+
+How it works microcopy (below steps):
+"No jargon. No pressure. You can pause or adjust recurring investments anytime."
+
+Interactive demo panel copy (CTA-driven):
+- Title: Try a demo investment
+- Inputs: Choose theme (dropdown), Amount (input), Frequency (radio: One-time / Weekly / Monthly), Button: Preview investment
+- Result text after preview: "A $10/month recurring investment in Green Economy will buy fractional units across 3 ETFs and 2 green bonds. Expected fees: 0.25% annualized."
+
+Section: Portfolio highlight carousel
+For each theme card include:
+- Title: Theme name (e.g., Green Economy)
+- Brief: 1–2 sentence mission statement
+- Allocation: sample allocation bullets (e.g., 50% Clean Energy ETFs, 30% Solar Infrastructure, 20% Green Bonds)
+- Risk level: Conservative / Balanced / Growth
+- CTA: Invest in this theme
+
+Section: Educational microcontent (three cards)
+1) "Dollar-Cost Averaging" — Explain benefits and how recurring investments smooth price volatility.
+2) "Fees & Transparency" — Explain fee types and how ArborVest keeps fees visible and simple.
+3) "Diversification" — Explain why spreading investments reduces unsystematic risk.
+
+Section: Testimonials & social proof
+Testimonial layout (three quotes):
+- "ArborVest made investing approachable. I started with $5/week." — Emily, 28
+- "Themed portfolios fit my values and gave me confidence to start." — Raj, 34
+- "I love the micro-lessons — I learned more in 10 minutes than months of reading online." — Tara, 22
+
+Section: FAQ (short answers)
+Q: What is the minimum investment? A: Start with as little as $1 for recurring deposits or $5 for one-time investments (MVP local wallet defaults; configurable per region).
+Q: Are my funds insured? A: In production, ArborVest partners with regulated custodians. For the MVP local mode, funds are stored in a demo wallet and not real money.
+Q: How do fees work? A: ArborVest charges a transparent management fee (e.g., 0.25% annually) plus any underlying fund fees.
+
+Section: Currency & region chooser microcopy
+Title: Prefer different currency?
+Body: Select your preferred currency and region in your profile. Available currencies: USD, EUR, GBP, INR, NGN, BRL. Amounts and fees will display in the selected currency (sample rates are illustrative in demo mode).
+
+Footer CTA banner
+Title: Ready to start growing your money?
+Subtitle: Create an account and begin with as little as $1.
+Primary CTA: Create account — Get started
+
+Footer: condensed site map (Home, How it Works, Portfolios, Learn, Pricing, About, Help)
+
+Accessibility notes for the Home page
+- All images include alt text descriptions. Hero snapshot alt: "Demo portfolio snapshot showing balance and allocations".
+- All interactive elements have keyboard focus states and aria-labels.
+- Use semantic HTML landmarks: <header>, <main>, <nav>, <footer>.
+
+SEO & Social Card copy
+- og:title: ArborVest — Invest Small, Grow Steady
+- og:description: Micro-investing for beginners. Start small, choose a theme, and automate recurring investments.
+- twitter:card: summary_large_image
+
+Complete home page body copy (to be used as final text on the page)
+[Hero]
+Invest small. Grow steady.
+Start with pocket change and build an investing habit that compounds over time. Choose a theme, set a plan, and let ArborVest handle the rest.
+[CTA] Get started — Create your free account
+[CTA] How it works — Learn the basics
+
+[Core benefits]
+Automatic contributions that fit your life.
+Schedule weekly, biweekly, or monthly deposits — even round-ups from purchases. Start at just $1 per week or choose a monthly amount.
+
+Invest in themes you care about.
+Curated portfolios for Green Energy, Global Tech, Healthcare Innovation, and Emerging Markets. Each portfolio is balanced for risk and aimed for long-term growth.
+
+Get fractional ownership.
+ArborVest purchases fractional shares so every dollar goes to work. You don't need whole shares to participate.
+
+[How it works]
+1. Create an account and pick a theme.
+2. Fund your wallet with a local deposit (demo mode) or connect a bank in production.
+3. Set recurring contributions or one-time investments.
+4. Monitor performance and continue learning.
+
+[End of Home Page Complete Text]
+
+Note: This text file contains the full copy for the home page, ready to be used by frontend developers. It includes hero, CTAs, feature sections, FAQ, and accessibility notes. Use the provided microcopy verbatim for button labels and inline help to ensure consistency.

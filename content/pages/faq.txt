@@ -1,0 +1,41 @@
+ArborVest — FAQ (Complete Text Content)
+
+Meta:
+Title: FAQ — Frequently Asked Questions
+Description: Answers to common questions about ArborVest, covering accounts, funding, fees, security, and product functionality.
+
+Headline: Frequently asked questions
+Lead: Quick answers to common questions. If you don’t find what you need, contact support.
+
+FAQ list (questions and full answers)
+Q1: What is ArborVest?
+A: ArborVest is a micro-investment platform that automates small, recurring investments into curated themed portfolios. It’s designed for beginners who want a low-friction way to start investing.
+
+Q2: How do I start?
+A: Create an account, choose a portfolio theme, fund your wallet (or connect a bank in production), and set recurrent or one-time investments.
+
+Q3: What is the minimum investment?
+A: In demo/local mode you can start as low as $1 per recurring contribution or $5 for one-time investments. Production minimums may vary by payment provider and region.
+
+Q4: Are my funds insured?
+A: In production, ArborVest partners with custodial providers; coverage depends on the custodian and jurisdiction. For demo/local mode, funds are not real and are for learning purposes only.
+
+Q5: How are fees charged?
+A: ArborVest charges a transparent platform management fee (example 0.25% annually). Underlying funds also have expense ratios which are disclosed on each portfolio page.
+
+Q6: Can I change or cancel recurring investments?
+A: Yes, you can pause, edit, or cancel recurring rules at any time from the Dashboard -> Recurring investments.
+
+Q7: How often are portfolios rebalanced?
+A: Portfolios are typically rebalanced quarterly or as needed when allocation drift exceeds thresholds.
+
+Q8: What is fractional investing?
+A: Fractional investing allows you to buy a portion of a share so your entire investment amount is used, even if it doesn’t equal a whole share price.
+
+Q9: What if an order fails?
+A: Failed orders are retried automatically according to a retry policy. If retries fail, you’ll receive a notification and can retry manually from the Orders page.
+
+Q10: How do I close my account?
+A: Contact support. We will help you withdraw any remaining balance and close your account after identity verification to prevent abuse.
+
+End of FAQ full text

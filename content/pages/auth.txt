@@ -1,0 +1,45 @@
+ArborVest — Auth Pages (Signup, Login, Recovery) Complete Text
+
+Meta:
+Title: Sign up or log in to ArborVest
+Description: Create your account or log in to manage investments, deposit funds, and track performance.
+
+Signup page copy
+Headline: Create your ArborVest account
+Lead: Sign up in less than 3 minutes. Choose your region and preferred currency to display balances.
+Form labels and microcopy:
+- Email — "Enter your email"
+- Password — "Choose a secure password" (with password strength hint)
+- Confirm password — "Re-type password"
+- Region — "Select your country/region"
+- Currency — "Preferred display currency"
+- CTA: "Create account"
+Success microcopy after signup: "Check your email for a verification link. Once verified, continue to set funding preferences."
+
+Login page copy
+Headline: Welcome back
+Lead: Log in to manage your account and investments.
+Form labels:
+- Email — "Enter your email"
+- Password — "Enter your password"
+- Remember me checkbox — "Remember this device"
+- CTA: "Log in"
+Forgot password: "Forgot your password? Reset it here." (link to recovery)
+
+Password recovery copy
+Headline: Reset your password
+Lead: Enter your email and we’ll send a secure link to reset your password.
+Form labels:
+- Email — "Enter your email"
+- CTA: "Send reset link"
+
+Email verification microcopy
+- "A verification link was sent to your email. Please click the link to verify and continue. If you didn't receive it, check spam or request a new link."
+
+2FA setup microcopy (optional)
+- "Add an extra layer of security with 2-factor authentication. Use an authenticator app or SMS." 
+
+Account closure warning copy
+- "Closing your account will initiate withdrawal of any remaining balance. This action is permanent and requires verification."
+
+End of Auth pages complete text

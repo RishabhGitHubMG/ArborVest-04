@@ -1,0 +1,74 @@
+ArborVest — Portfolios Page (Complete Text Content)
+
+Meta:
+Title: Portfolios — Choose a theme to invest in
+Description: Browse ArborVest's curated themed portfolios. Each theme includes allocation, risk level, top holdings, fees, and a clear explanation of strategy.
+
+Intro (headline + lead)
+Headline: Curated portfolios for different goals and values
+Lead: Explore our themed portfolios. Each is built with diversification and a long-term view. Pick a theme that matches your interests and risk tolerance, or create a custom allocation.
+
+Portfolio card template (for each item in the grid):
+- Card title: "Green Economy"
+- Subtitle: "Clean energy, renewables, and sustainable infrastructure"
+- Allocation bullets:
+  - 50% Clean Energy ETFs (ETFs that track renewable energy indices)
+  - 30% Solar Infrastructure REITs
+  - 20% Green Bonds
+- Risk level: Balanced
+- Fee: 0.25% annual management fee
+- Minimum suggested investment: $5 (demo mode)
+- CTA: Invest in Green Economy
+
+Portfolio detail page copy (complete layout text):
+Header: Green Economy — Clean energy investments
+Intro paragraph: The Green Economy portfolio targets companies and projects that enable clean energy production and distribution. This portfolio mixes growth-oriented ETFs, infrastructure REITs that own solar/wind assets, and green bonds for stability.
+
+Allocation section:
+- Brief: The portfolio aims to balance growth with income through a mix of equities and fixed income.
+- Table format text:
+  - Clean Energy ETFs — 50% — Explanation: Broad exposure to companies in renewable energy.
+  - Solar Infrastructure REITs — 30% — Explanation: Income-generating assets with stable cash flow.
+  - Green Bonds — 20% — Explanation: Lower volatility instruments that finance sustainable projects.
+
+Performance & fees:
+- Sample chart caption: 3-year simulated performance (demo data)
+- Fee breakdown text: Management fee: 0.25% annual. Underlying fund fees may apply.
+
+Risk & suitability:
+Paragraph: Suitable for investors seeking exposure to sustainability themes and who accept moderate volatility for long-term growth.
+
+FAQ specific to portfolios:
+Q: How often are portfolios rebalanced? A: Portfolios are rebalanced quarterly or as needed if allocations drift significantly.
+Q: Can I change allocations? A: Yes — advanced users can create custom allocations; defaults are provided for simplicity.
+
+Compare tool copy:
+Title: Compare portfolios
+Instruction: Select up to three portfolios to compare allocations, fees, and simulated returns side-by-side.
+CTA: Compare selected
+
+Invest modal copy (text used in modal):
+Title: Invest in Green Economy
+Step 1: Choose amount — Input label: "Amount to invest (in your selected currency)"
+Step 2: Choose frequency — Radio options: One-time, Weekly, Monthly, Custom
+Step 3: Confirmation text: "By confirming you authorize ArborVest to allocate funds according to the portfolio allocation. In demo mode, this will simulate a purchase and record holdings in your local wallet."
+Confirm button: "Confirm investment"
+
+Accessibility & notes
+- All portfolio data should be presented using accessible tables or lists with aria-labels.
+- Use color sparingly in charts with accessible color palettes and add patterns for users with color vision deficiency.
+
+Complete portfolios page body copy (for templates and static rendering)
+[Headline]
+Curated portfolios for different goals and values
+
+[Lead]
+Explore our themed portfolios. Each is built with diversification and a long-term view. Pick a theme that matches your interests and risk tolerance, or create a custom allocation.
+
+[Card example - Green Economy]
+Green Economy — Clean energy investments
+The Green Economy portfolio targets companies and projects that enable clean energy production and distribution. Mix of ETFs, REITs, and green bonds for balance.
+Allocation: 50% Clean Energy ETFs, 30% Solar Infrastructure REITs, 20% Green Bonds.
+Fees: 0.25% annual management fee. Minimum suggested investment: $5 (demo mode).
+
+[End of Portfolios page content]

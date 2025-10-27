@@ -1,0 +1,311 @@
+ArborVest — Full Website Visual & Interaction Specification
+
+Purpose
+-------
+This document describes, in detail, the visual design, page composition, and interaction flow for the complete ArborVest website. It is intended for designers, frontend developers, and product stakeholders. The goal is to provide a pixel-conscious, behaviorally complete blueprint for the site so it can be implemented consistently and accessible across devices.
+
+Document structure
+------------------
+1) Global themes, tokens, and style guide
+2) Shared layout: header, nav, footer, and global components
+3) Page-by-page visual and content description (desktop/tablet/mobile)
+   - Home
+   - How It Works
+   - Portfolios (catalog)
+   - Portfolio detail
+   - Signup, Login, Onboarding
+   - Dashboard (authenticated)
+   - Funding (Deposit & Withdraw flows)
+   - Orders & Transactions
+   - Recurring investments
+   - Learn center & Articles
+   - Blog, Press, Careers
+   - Pricing & Fees
+   - Support / Contact / Help Center
+   - Legal: Terms & Privacy
+   - Admin console (basic)
+4) Interaction patterns & microcopy
+5) Accessibility & responsive behavior
+6) Developer & testing notes
+
+1) Global theme and design tokens
+---------------------------------
+A. Color system (HSL CSS variables) — use variables compatible with Tailwind's hsl(var(--...)) patterns
+- --bg: 210 27% 98% (page background)
+- --surface: 210 22% 100% (cards & surfaces)
+- --ink: 215 20% 12% (body copy)
+- --muted: 215 12% 60% (muted copy)
+- --primary: 220 88% 52% (brand blue)
+- --primary-600: 220 85% 45%
+- --accent: 150 60% 45% (green accent for growth & success)
+- --danger: 5 85% 57%
+- --success: 145 62% 36%
+
+B. Typography
+- Headline: Merriweather, serif — H1 48px, H2 36px, H3 28px; use 700 weight for H1/H2.
+- Body/UI: Inter, 16px base, line-height 1.5.
+- Scale uses 8px baseline multiples for spacing.
+
+C. Elevation & radius
+- Card shadow: 0 6px 20px rgba(17,24,39,0.06)
+- Radius tokens: --r-sm: 6px, --r-md: 10px, --r-lg: 16px
+
+D. Iconography & imagery
+- Use simple geometric outline icons. Illustrations should be muted, semi-abstract with brand accent.
+- All UI images must have alt attributes and decorative images marked appropriately.
+
+2) Shared layout and core components
+-----------------------------------
+Header (persistent)
+- Height: 72px desktop, 56px mobile
+- Left: Logo + brand name. Logo is a compact mark for mobile and full logo on desktop.
+- Center (desktop): primary nav: Home, How It Works, Portfolios, Learn, Pricing, Blog
+- Right: CTA button (Get started / Dashboard), and login or profile avatar if signed in
+- Mobile: hamburger menu toggles slide-over nav; persistent bottom CTA optional on narrow screens
+- Behavior: sticky with subtle backdrop-blur and drop shadow after scroll > 24px
+
+Footer (persistent)
+- Wide footer with 4 columns: Product, Learn, Company, Legal
+- Small print row: copyright, contact email, social icons
+- Footer background: slightly darker surface with subtle top border
+
+Navigation notes
+- Active nav item: underline band with brand primary color or subtle pill.
+- Every nav item links to an internal route; no dead links.
+
+Core components
+- Button variants: primary (filled brand), outline, ghost link, danger
+- Card: surface block with padding, optional header, CTA area
+- Modal: centered with overlay; ESC & outside click dismiss (unless required for critical actions)
+- Input fields: label + helper + inline validation
+- Toasts/notifications: top-right transient messages with success, info, warn, error styles
+- Table & list patterns: responsive tables, alternate row shading for readability
+
+3) Page-by-page visual + interaction detail
+------------------------------------------
+For each page: description, hero/lead, content sections, CTAs, interactions, responsive notes.
+
+A. Home (Landing)
+- Purpose: communicate core value proposition, highlight benefits, convert visitors to signups.
+- Above the fold (hero): two-column layout on desktop.
+  - Left column: prominent headline "Invest small. Grow steady.", subheadline, primary CTA "Get started" and secondary anchor link "How it works".
+  - Right column: demo portfolio card: balance, 30-day change (color-coded), line sparkline, mini pie chart of allocations.
+- Below hero: trust band, logos or rating 4.8/5.
+- Feature strip (three columns): Auto Contributions, Themed Portfolios, Fractional Shares. Each uses icon + short copy.
+- How it works: 4-step horizontally aligned cards with subtle step indicators.
+- Portfolios carousel: large cards with preview image, allocations, risk, CTA "Invest".
+- Education & Learn preview: three cards linking to Learn center lessons.
+- Testimonials: three quotes with avatars.
+- Footer CTA banner: "Ready to start? Create an account in under 3 minutes." CTA.
+
+Interactions
+- Hero CTAs open signup / modal; secondary anchors scroll to section.
+- Portfolio card CTAs open a modal with invest flow.
+- Carousel supports keyboard navigation and swipe.
+
+Responsive notes
+- Mobile: content stacks vertically, hero demo card becomes under the copy, CTA becomes full width.
+- Keep heading sizes fluid for small screens.
+
+B. How It Works
+- Full page that expands Step 1..6 with illustrations.
+- Each step: left illustration (or numbered circle), right copy. On mobile, stack with illustration on top.
+- Include an interactive demo panel: choose theme + amount + frequency -> preview sample allocation and estimated fees.
+- Microcopy: emphasize controllability and ability to pause/cancel recurring investments.
+
+C. Portfolios (catalog)
+- Grid layout: 2 columns on tablet, 3 on desktop. Each card has theme, short mission statement, allocation bullets, risk badge, fee tag, CTA.
+- Filter & sort controls above grid (risk, fee, min amount, sustainability score). Controls are pill chips and dropdowns.
+- Compare tool: allow selecting up to 3 portfolios to open a compare drawer with side-by-side allocation and fees.
+
+Portfolio card interactions
+- Hover: subtle lift and reveal "Invest" button.
+- Click: open detail overlay or navigate to /portfolios/:slug.
+
+D. Portfolio detail
+- Header with theme title, one-line mission, risk badge, fee band, CTA invest button.
+- Secondary nav: Overview, Allocations, Performance, Holdings, FAQ.
+- Hero strip: allocation donut + quick stats (YTD, 1Y, 3Y simulated, fee)
+- Allocation table: asset, percent, explanation tooltip
+- Performance chart: interactive with timescale toggles (1W, 1M, 3M, 1Y, All). Provide accessible data table alternative.
+- Holdings list: top holdings with quantity and percent.
+- Invest modal: amount, frequency, preview cost/fees, confirm. For demo, simulate and update local wallet.
+
+E. Signup / Login / Onboarding
+Signup page
+- Progressive sign-up: email + password first, then profile steps in onboarding modal.
+- Allow social sign-in placeholders if desired.
+Login
+- Email + password, remember me, forgot password link.
+
+Onboarding flow (multi-step modal)
+1) Welcome & region/currency (region auto-detected but editable)
+2) Risk questionnaire (short 3–4 questions) -> yields recommended portfolio
+3) Funding preference: demo wallet vs bank link (if production integrated)
+4) Recurring suggestion: offer suggested recurring amounts based on demographics
+5) Finish: optional micro-tour overlay showing dashboard CTA
+
+Accessibility notes
+- Use progress indicators for onboarding steps.
+- Keyboard-forward forms and clear error messaging.
+
+F. Dashboard (Authenticated)
+- Goal: show current net balance, performance, quick actions, and progress
+- Layout: hero summary at top (total balance, 30-day change, quick actions: Deposit, Invest, Withdraw). Below: left column portfolios, right column recent activity + learning.
+- Portfolio cards: for each user portfolio show mini donut, value, P/L, actions (View, Add funds, Edit recurring)
+- Transaction list: chronological with type icons and status badges.
+- Insights: personalized tiny cards with micro-learning suggestions.
+
+Interactions
+- Portfolio click expands into inline panel with holdings and trade history.
+- Floating "Invest" action (FAB) on mobile.
+- On click deposit/invest open corresponding modal/flow.
+
+G. Funding — Deposit & Withdraw flows
+Deposit flow (3-step modal)
+1) Choose method: Demo wallet (instant) / Link Bank (production) / Card
+2) Input amount & frequency, optionally set rounding/round-ups
+3) Confirm: show fees and expected settlement time
+Processing states
+- Pending -> Completed -> Settled
+- For demo, Completed immediate; label clearly as "Demo mode: simulated".
+
+Withdraw flow
+- Choose destination bank, amount, confirm; show hold times and security step (2FA or email confirm if necessary)
+
+H. Orders, Transactions, & Ledger
+Orders
+- List all orders with filters: type (one-time/recurring), status, date range
+- Order detail shows audit trail and provider references
+
+Transactions
+- Ledger with debit/credit columns, balance after transaction, reference ids and notes
+- Export CSV button
+
+I. Recurring investments
+Recurring list
+- Show active recurring rules with amount, frequency, next execution date, and next estimated allocation
+- Allow pause/edit/cancel
+- Provide history of executions with status
+
+Scheduler behavior
+- UI explains how scheduler executes (next business day, etc.) and what happens if the wallet lacks funds
+
+J. Learn center & Articles
+- Landing: categories, featured lessons, progress badges
+- Lesson page: title, estimated read time, content with examples, shortcode takeaways
+- Provide transcripts for audio and accessible structure
+
+K. Blog, Press, Careers
+- Blog listing with filters and tags. Article detail pages with author, date, and social share
+- Press page houses press kit downloads and contact
+- Careers lists roles with apply CTA and link to email
+
+L. Pricing & Fees
+- Clear breakdown of platform fee + underlying fund fees
+- Fee calculator: interactive widget — average balance and monthly contribution -> estimated fees
+- Billing history in user settings
+
+M. Support / Contact / Help Center
+- Centralized help center with search, categories, and top articles
+- Contact form with inbox copy and expected response times
+- For urgent issues: clearly visible escalation path
+
+N. Legal: Terms & Privacy
+- Full texts accessible, linked in footer
+- Clear summaries at top of each legal page for legibility
+
+O. Admin Console (basic MVP)
+- Admin dashboard: user count, funds in system (demo mode), pending orders, failed jobs
+- Users list with quick actions: view ledger, impersonate, flag KYC
+- Portfolios manager to edit allocation JSON and publish changes
+- Orders queue for manual retry and logs
+
+P. Error & Empty States
+- Friendly human copy with action suggestions
+- Error page includes error id for support referencing
+
+4) Interaction patterns & microcopy
+---------------------------------
+Primary microcopy rules
+- Keep CTA copy short and action-oriented: "Get started", "Invest $5", "Confirm investment"
+- For critical flows, add helper copy to explain consequences
+- Use consistent labels: "Deposit" vs "Add funds" (prefer one term across the app)
+
+Button & link behaviors
+- Primary buttons always filled with --primary; disabled state reduces opacity and removes hover
+- Links within body copy appear inline with underline on hover and a subtle icon for new actions
+
+Forms & validation
+- Inline validation on blur with clear messages above fields
+- Use accessible aria-live regions for form error announcements
+
+Toasts, modals & confirmations
+- Confirm destructive actions with modal and secondary confirmation text (e.g., "This will cancel future recurring contributions.")
+- Use toasts for non-blocking confirmations (e.g., "Recurring investment scheduled")
+
+5) Accessibility & responsive behavior
+-------------------------------------
+A. Keyboard navigation
+- All interactive elements reachable via keyboard with logical tab order
+- Skip to main content link at top of pages
+
+B. Color & contrast
+- Ensure body text contrast >= 4.5:1. Headline large text >= 3:1 allowed for large sizes.
+
+C. Motion
+- Respect prefers-reduced-motion. Disable non-essential animations and use reduced-transition durations.
+
+D. Screen reader & semantics
+- Use landmarks (<header>, <main>, <nav>, <footer>) and ARIA roles for dynamic content
+- Charts provide data tables or aria-describedby with summarized data
+
+E. Responsive design
+- Mobile-first approach. Use breakpoints: sm (<640px), md (640–900px), lg (900–1280px), xl (>=1280px)
+- Navigation collapses into slide-over with clear item grouping
+- Large interactive targets (>=44px) on touch devices
+
+6) Developer & testing notes
+----------------------------
+A. Components & reuse
+- Break UI into small components: Button, Card, Modal, FormField, Toast, Chart, Donut, Sparkline, PortfolioCard
+- Keep styles token-driven (Tailwind + CSS variables)
+
+B. Data & local DB
+- Local DB: SQLite for dev; JSON for small mock front-end only. Keep seed scripts to populate demo data.
+- Ensure API contract mocks are stable for front-end dev early on.
+
+C. Tests
+- Unit tests for core logic and scheduling
+- Integration tests for API endpoints (use in-memory DB for CI)
+- E2E tests (Playwright) for core flows: signup, add demo funds, make a one-time investment, schedule recurring, pause recurring
+
+D. Observability
+- Add structured logging and error ids returned to UI
+- Hook up Sentry (or equivalent) with user context for errors in production
+
+E. Deployment
+- Static front-end deploy to Netlify/Vercel. Backend deploy to a small VPS or serverless provider. Use environment variables for secrets and a CI pipeline for tests and deploys.
+
+Appendix: Page property quick-reference (visual & content summary)
+----------------------------------------------------------------
+Home: Hero with demo snapshot; feature strip; how it works; portfolio carousel; testimonial; CTA banner
+How It Works: Step-by-step explainer + interactive demo
+Portfolios: Grid, filters, compare tool
+Portfolio Detail: Allocation, performance, invest modal
+Signup & Onboarding: Multi-step with region/currency and risk questionnaire
+Dashboard: Summary, portfolio cards, transactions, quick actions
+Funding: Deposit/withdraw modals + settlement UX
+Orders & Transactions: Ledger, exports
+Recurring: Rules list, history, edit/pause
+Learn: Lessons, micro-lessons, quizzes
+Blog/Press/Careers: Standard content & CTAs
+Pricing: Fee breakdown + calculator
+Support & Legal: Help center, contact form, Terms & Privacy
+Admin: Users, portfolios, orders, job queue
+
+Final notes
+-----------
+This specification is intentionally prescriptive to reduce ambiguity for implementation. Use the tokens and component patterns defined here to produce a consistent UI across the product. Prioritize accessibility, clarity, and trust-building microcopy. For production integrations (Plaid, Stripe, custodians), update UX to reflect real settlement times, provider limitations, and legal requirements.
+
+End of specification.

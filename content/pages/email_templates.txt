@@ -1,0 +1,60 @@
+ArborVest — Email Templates (Complete Text Content)
+
+Overview:
+This file contains complete copy for common transactional and marketing emails. Provide plain-text fallback and HTML versions.
+
+1) Welcome email
+Subject: Welcome to ArborVest — Start investing today
+Body:
+Hi {firstName},
+Welcome to ArborVest! We're excited to help you start your investing journey. Create your first deposit or explore themed portfolios to get started.
+Get started: [CTA link]
+Thanks,
+The ArborVest team
+
+2) Email verification
+Subject: Verify your ArborVest email
+Body:
+Hi {firstName},
+Please verify your email by clicking the link below: [Verify Email Link]
+If you didn’t create an account, ignore this message.
+
+3) Password reset
+Subject: Reset your ArborVest password
+Body:
+Hi {firstName},
+You requested a password reset. Click the link below to set a new password. This link expires in 60 minutes.
+[Reset Link]
+If you didn't request a reset, please contact support.
+
+4) Deposit confirmation
+Subject: Deposit received
+Body:
+Hi {firstName},
+We’ve received your deposit of {amount} into your ArborVest wallet. You can view details in your dashboard.
+If you did not authorize this deposit, contact support immediately.
+
+5) Recurring investment executed
+Subject: Recurring investment executed — {amount} to {portfolio}
+Body:
+Hi {firstName},
+Your recurring investment of {amount} to {portfolio} executed successfully. You can view the transaction in your Orders or Transactions page.
+
+6) Failed charge alert
+Subject: Action required — Deposit failed
+Body:
+Hi {firstName},
+We attempted to process a deposit of {amount}, but it failed. Please update your funding method and retry.
+
+7) Account closure confirmation
+Subject: Account closed
+Body:
+Hi {firstName},
+Your account has been closed and remaining balance (if any) will be returned per the withdrawal instructions. If you didn’t request this, contact support.
+
+Tone & best practices
+- Keep subject lines clear and action-oriented.
+- Include support contact info in footer of transactional emails.
+- Avoid promotional content in security-sensitive emails (verification, password reset).
+
+End of Email templates content

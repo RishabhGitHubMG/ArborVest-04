@@ -1,0 +1,60 @@
+ArborVest — How It Works (Complete Text Content)
+
+Meta:
+Title: How ArborVest Works — Simple steps to start investing
+Description: Step-by-step explanation of ArborVest’s process: create an account, choose a theme, fund your wallet, set recurring investments, and track performance.
+
+Headline: How ArborVest works — Simple, automated investing
+Lead: ArborVest helps you start investing with small, regular contributions. Our process is designed to remove friction and provide clarity so you can build a consistent habit.
+
+Step-by-step flow
+1) Create your account
+- Text: Sign up with your email and choose a secure password. During signup, pick your preferred region and display currency (USD, EUR, GBP, INR, NGN, BRL). We’ll use your preference to display balances and fees.
+- Microcopy: "No credit card required to create an account."
+
+2) Choose a theme
+- Text: Browse curated themed portfolios such as Green Economy, Global Tech, Healthcare Innovation, and Emerging Markets. Each portfolio includes a clear allocation table, expected risk level, and fee disclosure.
+- Microcopy: "Themes are curated by our research team and rebalanced occasionally to maintain target allocations."
+
+3) Fund your wallet (Local Demo or Production)
+- Local demo: Add funds instantly using the demo wallet. These are simulated transactions for learning and demoing features.
+- Production: Connect a bank account or card (when enabled) to fund real investments. ArborVest will show expected settlement times and any third-party processing delays.
+- Microcopy: "You can start with as little as $1 per recurring contribution."
+
+4) Set your schedule
+- Text: Set one-time, weekly, biweekly, or monthly contributions. You can also enable round-ups that invest spare change from transactions into your selected portfolios.
+- Microcopy: "You can pause or cancel recurring contributions anytime."
+
+5) Execution and allocation
+- Text: On execution, funds are allocated across the portfolio according to the target allocations and used to purchase fractional shares or fund instruments. The system updates holdings and ledger entries after the purchase completes.
+- Microcopy: "Execution times depend on funding source; demo wallet is instant."
+
+6) Track & learn
+- Text: The dashboard shows balance, performance charts, transaction history, and personalized micro-lessons. Use the Learn center to build knowledge over time.
+- Microcopy: "All investments carry risk; past performance is not indicative of future results."
+
+Security & trust notes
+- Encryption: Sensitive data is encrypted at rest and in transit.
+- Demo mode caution: Demo wallet is for simulation and learning; funds are not real.
+- Fees: Transparent fee disclosure on portfolio pages.
+
+Call to action
+- CTA: Create account — Start your first deposit
+- Secondary CTA: Explore portfolios — Browse themes
+
+Complete How It Works page body copy (verbatim for templates)
+[Headline]
+How ArborVest works — Simple, automated investing
+
+[Lead]
+ArborVest helps you start investing with small, regular contributions.
+
+[Steps]
+1. Create your account — pick region and currency.
+2. Choose a theme — explore curated portfolios.
+3. Fund your wallet — demo or connect a bank.
+4. Set your schedule — one-time or recurring.
+5. Execution — funds allocated and fractional purchases made.
+6. Track & learn — view dashboard and education content.
+
+[End of How It Works complete text]

@@ -1,0 +1,25 @@
+ArborVest — Header & Footer (Complete Text Content)
+
+Global header content (text & labels)
+- Brand: ArborVest
+- Nav links: Home, How it Works, Portfolios, Learn, Pricing, Blog
+- Auth buttons: "Log in" and primary CTA "Get started"
+- Mobile menu label: "Menu"
+- Profile menu items (when logged in): Dashboard, Settings, Billing, Help, Log out
+
+Header accessibility notes
+- Logo alt: "ArborVest logo"
+- Use aria-labels for nav regions and menu buttons
+
+Global footer content (text & links)
+- Quick links column: Home, Portfolios, How it Works, Pricing
+- Learn column: Learn center, Blog, FAQs
+- Company column: About, Careers, Press
+- Legal column: Terms, Privacy
+- Small print: "© {year} ArborVest. All rights reserved." "Contact: support@arborvest.example"
+
+Footer microcopy
+- "Investing involves risk. Please read our Terms and Privacy policy."
+- "This demo app stores demo funds locally; no real money is used."
+
+End of Header & Footer content

@@ -1,0 +1,41 @@
+ArborVest — Privacy Policy (Full Text - Example / Template)
+
+IMPORTANT: This is a template and not legal advice. Consult a lawyer to tailor to your jurisdiction and product.
+
+1. Introduction
+We are committed to protecting your privacy. This policy explains how we collect, use, and share information.
+
+2. Information We Collect
+- Information you provide: name, email, payment info (when used), profile details.
+- Automatically collected: usage data, device info, IP address.
+- Transaction data: deposit, withdrawal, and order history.
+
+3. How We Use Information
+- To operate and improve the service, process transactions, send notifications, and for security monitoring.
+
+4. Sharing & Disclosure
+- We share necessary information with service providers (payment processors, custodians) under confidentiality agreements.
+- We may disclose in response to legal requests or to protect safety and security.
+
+5. Data Security
+- We use encryption in transit and at rest, access controls, and periodic security reviews.
+
+6. International Transfers
+- Data may be transferred and processed in other jurisdictions with adequate protections.
+
+7. Data retention
+- We retain data as necessary for operations, legal obligations, and dispute resolution.
+
+8. Your rights
+- Access, correction, deletion, and portability in applicable jurisdictions. Contact support to request.
+
+9. Children
+- Service is not intended for children under 13. We do not knowingly collect data from children.
+
+10. Changes to policy
+- We will notify users of material changes to this policy.
+
+11. Contact
+- privacy@arborvest.example
+
+End of Privacy template — consult legal counsel to finalize.

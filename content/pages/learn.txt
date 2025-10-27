@@ -1,0 +1,45 @@
+ArborVest — Learn Center (Complete Text Content)
+
+Meta:
+Title: Learn — Investing guides and micro-lessons
+Description: Short, accessible articles and interactive lessons designed to help beginners understand investing basics and make confident decisions.
+
+Headline: Learn — Bite-sized lessons to build investing confidence
+Lead: Our Learn center delivers short, practical lessons on investing fundamentals. Each lesson is 1–5 minutes and includes examples, definitions, and suggested next steps.
+
+Lesson categories
+1) Getting Started — Why start early, how compound interest works, setting goals.
+2) Basics of Investing — Stocks, bonds, ETFs, mutual funds, and fractional shares.
+3) Strategies — Dollar-cost averaging, diversification, risk management.
+4) Fees & Taxes — Understanding fees, expense ratios, and tax basics.
+5) Themed Investing — How themes are chosen and the risks involved.
+
+Sample lesson: Dollar-cost averaging
+- Title: Dollar-cost averaging: invest consistently, reduce timing risk
+- Body: Dollar-cost averaging (DCA) is the practice of investing a fixed amount on a regular schedule regardless of price. Over time, this strategy can reduce the risk of poor timing. ArborVest makes DCA easy by automating recurring contributions.
+- Key takeaway: Consistency matters more than timing for long-term growth.
+
+Interactive guides and tools
+- Calculator: "How much should I invest?" — Users input target goal and timeline to see required contributions.
+- Quiz: Short readiness quiz to suggest conservative/balanced/growth portfolio.
+
+Glossary & FAQ snippets
+- Fractional shares: Explanation and example.
+- Expense ratio: How ongoing fund fees impact returns.
+- Rebalancing: Why it’s done and how often.
+
+CTA and learning path
+- "Start learning" CTA on each lesson to guide users through a recommended sequence based on experience level.
+- Progress tracker shows lessons completed and badges earned.
+
+Accessibility notes
+- Lessons available in text and audio formats; transcripts provided for each audio lesson.
+
+Complete Learn page body copy (verbatim)
+[Headline]
+Learn — Bite-sized lessons to build investing confidence
+
+[Lead]
+Short, practical lessons on investing fundamentals. Each lesson is 1–5 minutes and includes examples, definitions, and suggested next steps.
+
+[End of Learn complete text]

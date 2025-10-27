@@ -1,0 +1,30 @@
+ArborVest — Press & Media (Complete Text Content)
+
+Meta:
+Title: Press — News and media resources
+Description: Media kit, press releases, and contact information for journalists.
+
+Headline: Press & media resources
+Lead: Welcome to the ArborVest press room. Find our latest press releases, media kit, and contact info below.
+
+Press kit contents
+- Company overview (one-pager)
+- Executive bios and headshots
+- Logos and brand assets in PNG and SVG
+- Recent press releases
+
+Contact for media
+- Email: press@arborvest.example
+- Response time: Typically 48 hours for press inquiries
+
+Sample press release headline
+- "ArborVest launches micro-investing platform to help beginners invest sustainably" (example)
+
+Complete Press page body copy (verbatim)
+[Headline]
+Press & media resources
+
+[Lead]
+Find our press kit and contact information for media inquiries.
+
+[End of Press content]

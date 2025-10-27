@@ -1,0 +1,49 @@
+ArborVest — Funding & Wallet Pages (Complete Text Content)
+
+Meta:
+Title: Funding — Deposit and withdraw funds
+Description: Steps and copy for depositing into your ArborVest wallet, managing funding methods, and understanding settlement timelines.
+
+Funding overview
+Headline: Funding — Add money to your ArborVest wallet
+Lead: Choose a funding method to add funds. In demo mode, deposits are instant and simulated for learning.
+
+Funding methods (copy for each)
+1) Demo Wallet (local)
+- Title: Demo wallet (instant)
+- Description: Add simulated funds instantly to explore features. These are not real funds.
+- CTA: "Add demo funds"
+
+2) Bank transfer (production)
+- Title: Link a bank account
+- Description: Securely link your bank to enable ACH transfers. Settlements may take 3–5 business days.
+- CTA: "Link bank account"
+
+3) Card (production)
+- Title: Add a debit/credit card
+- Description: Instant top-ups via card may be available depending on region. Small verification charges may apply.
+- CTA: "Add card"
+
+Deposit flow copy (step descriptions)
+- Step 1: Choose method — demo wallet, bank, card
+- Step 2: Enter amount and frequency (one-time or recurring)
+- Step 3: Confirm and submit — show fees, if any
+- Step 4: Processing & confirmation — show expected timeline and receipt
+
+Withdrawal flow copy
+- Step 1: Choose withdrawal destination (linked bank)
+- Step 2: Choose amount
+- Step 3: Confirm — show hold times and any fees
+- Step 4: Processing — withdrawal requests may take several business days depending on provider
+
+Security & risk microcopy
+- "For security, large withdrawals may require additional verification."
+
+Complete Funding page body copy (verbatim)
+[Headline]
+Funding — Add money to your ArborVest wallet
+
+[Lead]
+Choose a funding method to add funds. In demo mode, deposits are instant and simulated for learning.
+
+[End of Funding complete text]

@@ -1,0 +1,65 @@
+ArborVest — About Page (Complete Text Content)
+
+Meta:
+Title: About ArborVest — Our mission and team
+Description: Learn about ArborVest's mission to make investing accessible, our team, values, and the principles that guide our product development.
+
+Intro (Headline + Lead)
+Headline: Our mission: Investing for everyone
+Lead: At ArborVest, we believe that investing should be simple, transparent, and accessible to people from all backgrounds. Our goal is to turn small, consistent actions into long-term financial growth.
+
+Founding story
+- Paragraph 1: The idea for ArborVest began when our founders noticed friends and family who wanted to invest but felt overwhelmed by jargon and high minimums. We saw an opportunity to combine elegant design, automated habits, and themed portfolios to lower the barrier.
+- Paragraph 2: We started with three principles: clarity, safety, and habit formation. Clarity means no hidden fees and plain-language explanations. Safety means protecting user data and using custodial partners in production. Habit formation means designing micro-interactions to help users invest regularly.
+
+Values & principles
+- Clarity: We explain fees, allocations, and expected outcomes in plain language.
+- Accessibility: Low minimums, clear microcopy, and educational content for beginners.
+- Responsibility: Ethical investment options and transparency about risk.
+- Privacy: We minimize data collection and protect user information.
+
+Team Overview
+- Headline: The team behind ArborVest
+- Paragraphs: Short bios for founder roles (CEO — background in fintech product, CTO — engineering and systems, Head of Research — ex-asset manager, Head of Design — product and UX). Keep bios short, human, and focused on mission.
+
+Our approach to portfolio construction
+- Paragraphs: Explain how we build themed portfolios: thematic research, allocation constraints, risk budgeting, and periodic rebalancing. Emphasize evidence-based selection and diversification.
+
+Security & Compliance
+- Short section explaining that in production ArborVest partners with regulated custodians and payment providers. For MVP local mode, funds are demo-only. Outline our policies for encryption, password hashing, and audit logging.
+
+Careers & culture
+- Call to action: "Join us" with link to careers/contact.
+- Small description: remote-friendly, diverse team, building with privacy-first mindset.
+
+Press & Media
+- Provide contact email for press inquiries and sample press kit paragraphs.
+
+Contact & Support
+- Headline: Need help?
+- Paragraphs: "Our support team is available via email at support@arborvest.example. For account security issues call +1-800-XXX-XXXX." (For demo use an email placeholder.)
+
+Footer linkback
+- "Return to Home" CTA and link to Pricing & Learn pages.
+
+Complete About page copy (verbatim for developers/markup)
+[Headline]
+Our mission: Investing for everyone
+[Lead]
+At ArborVest, we believe that investing should be simple, transparent, and accessible to people from all backgrounds. Our goal is to turn small, consistent actions into long-term financial growth.
+
+[Founding story]
+The idea for ArborVest began when our founders noticed friends and family who wanted to invest but felt overwhelmed by jargon and high minimums. We saw an opportunity to combine elegant design, automated habits, and themed portfolios to lower the barrier.
+
+We started with three principles: clarity, safety, and habit formation. Clarity means no hidden fees and plain-language explanations. Safety means protecting user data and using custodial partners in production. Habit formation means designing micro-interactions to help users invest regularly.
+
+[Values & Team]
+Clarity, Accessibility, Responsibility, Privacy.
+
+[Security]
+In production ArborVest partners with regulated custodians and payment providers. For the local MVP mode, funds are demo-only. We encrypt sensitive data, hash passwords using bcrypt, and maintain audit logs for financial actions.
+
+[Contact]
+support@arborvest.example
+
+End of About page complete text.

@@ -1,0 +1,42 @@
+ArborVest — Contact & Support (Complete Text Content)
+
+Meta:
+Title: Contact — Get help from ArborVest support
+Description: Contact ArborVest support for account, billing, and technical questions. Emergency contact and support hours listed.
+
+Headline: Need help? We're here for you.
+Lead: Our support team is available to help with account setup, deposits, or any issues. For security-sensitive matters, include your user id and a brief description.
+
+Support channels
+- Email: support@arborvest.example (demo placeholder)
+- Response time: Typical response within 24 hours; emergency issues prioritized.
+- Support hours: Mon–Fri 9:00–18:00 (local time)
+
+Contact form fields (copy for labels and placeholders)
+- Name — "Full name"
+- Email — "your@email.example"
+- Subject — "How can we help?"
+- Message — "Describe your issue or question"
+- CTA: "Send message"
+
+Security & privacy note
+- "Do not include sensitive information such as passwords or full bank account numbers in support messages."
+
+Enterprise & press inquiries
+- Enterprise partnerships: partnerships@arborvest.example
+- Press: press@arborvest.example
+
+FAQ quick links
+- Link CTA: "Visit our Help Center" — links to FAQ and Learn pages.
+
+Contact page body copy (verbatim for templates)
+[Headline]
+Need help? We're here for you.
+
+[Lead]
+Our support team is available to help with account setup, deposits, or any issues. Typical response within 24 hours.
+
+[Contact form]
+Name, Email, Subject, Message — Send message
+
+[End of Contact complete text]
